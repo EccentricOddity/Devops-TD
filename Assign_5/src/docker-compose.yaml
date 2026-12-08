@@ -1,0 +1,38 @@
+version: '1.0'
+
+services:
+  backend:
+    build: 
+      context: .
+      dockerfile: Dockerfile-backend
+    hostname: backend-host
+    volumes:
+      - ./Backend:/app
+    networks:
+      - nodepyend
+    environment:
+      MONGO_URI: ${MONGO_URI}
+    ports:
+      - "8000:4000"
+
+  frontend:
+    build: 
+      context: .
+      dockerfile: Dockerfile-frontend
+    hostname: frontend-host
+    volumes:
+      - ./Frontend:/app
+    networks: 
+     - nodepyend
+    environment:
+      - BACKEND_URL=http://backend:4000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    links:
+      - backend
+
+networks:
+  nodepyend: 
+    driver: bridge

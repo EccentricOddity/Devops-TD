@@ -12,6 +12,7 @@ Assignments are organized by course topic or module. Use the folders below to fi
 ├── Python Refresher/   # Python hands on
 ├── Flask/   # Flask hands on
 ├── Git & GitHub/   # Git hands on
+├──  Docker with flask and express micro services
 └── README.md
 ```
 
@@ -24,6 +25,7 @@ Assignments are organized by course topic or module. Use the folders below to fi
 | Python Refresher | Assign_2/ |  Referesher on Python Fundamentals|
 | Flask API & UI | Assign_3/ |  Login form using Flask|
 | Git & GitHub | Assign_4/ |  Git hands on|
+| Docker | Assign_5/ |Docker with flask and express micro services |
 
 ## How to use this repository
 
